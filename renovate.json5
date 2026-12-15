@@ -1,33 +1,3 @@
 {
-  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
-  extends: [
-    'config:recommended',
-    ':enablePreCommit',
-    ':rebaseStalePrs',
-    'group:allNonMajor',
-  ],
-  labels: [
-    'dependencies',
-  ],
-  schedule: [
-    'before 5am on saturday',
-  ],
-  packageRules: [
-    {
-      matchUpdateTypes: [
-        'minor',
-        'patch',
-        'pin',
-        'digest',
-      ],
-      automerge: true,
-      automergeType: 'branch',
-    },
-  ],
-  lockFileMaintenance: {
-    enabled: true,
-    schedule: [
-      'before 5am on saturday',
-    ],
-  },
+  enabled: false,
 }
